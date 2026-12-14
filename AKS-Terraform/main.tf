@@ -28,6 +28,8 @@ resource "azurerm_kubernetes_cluster" "aks" {
     vnet_subnet_id = azurerm_subnet.aks_subnet.id
   }
 
+
+
   identity {
     type = "SystemAssigned"
   }
